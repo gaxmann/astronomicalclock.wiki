@@ -2,4 +2,4 @@
 
 The documentation for Astronomical Sun Clock and Gordon's Sun Clock is maintained in a shared wiki:
 
-**[Wiki](https://github.com/gaxmann/gordonssunclock/wiki)**
+**[Open the Wiki >](https://github.com/gaxmann/gordonssunclock/wiki)**
